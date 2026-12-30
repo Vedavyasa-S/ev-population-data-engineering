@@ -50,17 +50,14 @@ The original CSV is maintained locally and is excluded from GitHub using .gitign
 
 
 EV\_population\_project/
-
+EV_population_project/
+│
 ├── README.md
-
 ├── .gitignore
-
 ├── sql/
-    ├── 01_data_exploration.sql
+│   └── 01_data_exploration.sql
 ├── data/
-
 ├── documentation/
-
 └── screenshots/
     ├── 01_sample_records.png
     ├── 02_null_check_key_columns.png
@@ -68,7 +65,6 @@ EV\_population\_project/
     ├── 04_non_zero_electric_range.png
     ├── 05_zero_electric_range.png
     └── 06_cafv_electric_range_analysis.png
-
 
 
 ### 6\. Project Workflow
@@ -117,7 +113,7 @@ These are observed relationships in the dataset. The underlying reason for zero 
 
 #### Current progress
 
-Data exploration and initial SQL profiling have been completed. The findings are being documented before moving into business analysis.
+The next phase will focus on SQL-based business analysis to identify EV adoption patterns, manufacturer performance and geographical distribution.
 
 ### 8\. Future Enhancements
 
